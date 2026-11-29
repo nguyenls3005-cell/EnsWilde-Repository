@@ -218,6 +218,14 @@
             "url": "wallpapers/passtheme/Planets.passthm",
             "preview": "previews/passtheme/images/Planets_preview.png",
             "authors": "@The_Nobl3_Guy on Twitter"
+        },
+        }
+        "id": 0,
+            "name": "Planets",
+            "description": "",
+            "url": "wallpapers/passtheme/Planets.passthm",
+            "preview": "previews/passtheme/images/Planets_preview.png",
+            "authors": "@The_Nobl3_Guy on Twitter"
         }
     ]
 }
