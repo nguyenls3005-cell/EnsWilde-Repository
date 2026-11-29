@@ -1,10 +1,27 @@
 {
     "identifier": "com.lsnguyen.enswilde",
     "name": "EnsWilde Repository",
+    "subtitle": "Passcode Theme & zPatch (.ens) Repository",
+    "description": "Kho theme màn hình khoá (.passthm / .3105pass) và gói patch (.ens) cho EnsWilde.",
     "icon": "assets/IMG_0238.png",
     "themes": [
         {
+            "id": 27,
+            "category": "zPatch (.ens)",
+            "name": "Sample zPatch (.ens) Package",
+            "subtitle": "Gói patch mẫu nạp vào zPatchStore",
+            "description": "Gói patch mẫu (.ens) để kiểm tra luồng tải và nạp vào zPatch Custom / Apply.",
+            "version": "1.0.0",
+            "authors": "EnsWilde Repository",
+            "bundleID": "com.lemon.lvoverseas",
+            "targetFile": "Library/Cookies/Cookies.binarycookies",
+            "url": "package/sample_patch.ens",
+            "icon": "assets/IMG_0238.png",
+            "preview": "assets/IMG_0322.png"
+        },
+        {
             "id": 26,
+            "category": "Passcode Theme",
             "name": "Among Us",
             "description": "When the impostor is sus.",
             "url": "package/AmongUsKeylock.passthm",
@@ -13,6 +30,7 @@
         },
         {
             "id": 25,
+            "category": "Passcode Theme",
             "name": "Adobe Dog",
             "description": "Funny dog from adobe stock photos.",
             "url": "package/BEST_adobe_dog.passthm",
@@ -21,6 +39,7 @@
         },
         {
             "id": 24,
+            "category": "Passcode Theme",
             "name": "Colored Numbers",
             "description": "A colorful key combination.",
             "url": "package/colored_numbers.passthm",
@@ -29,6 +48,7 @@
         },
         {
             "id": 23,
+            "category": "Passcode Theme",
             "name": "Rainbow Doodle",
             "description": "A colorful key combination.",
             "url": "package/Rainbow_Doodle.passthm",
@@ -37,6 +57,7 @@
         },
         {
             "id": 22,
+            "category": "Passcode Theme",
             "name": "1.1.1.1",
             "description": "DNS never looked this good.",
             "url": "package/Cloudflare.passthm",
@@ -45,6 +66,7 @@
         },
         {
             "id": 21,
+            "category": "Passcode Theme",
             "name": "Roman Numerals",
             "description": "Rome.",
             "url": "package/roman_numerals.passthm",
@@ -53,6 +75,7 @@
         },
         {
             "id": 20,
+            "category": "Passcode Theme",
             "name": "Minecraft",
             "description": "Cubic fun.",
             "url": "package/minecraft.passthm",
@@ -61,6 +84,7 @@
         },
         {
             "id": 19,
+            "category": "Passcode Theme",
             "name": "Cute Cat",
             "description": "Cuteee",
             "url": "package/Cutecat.passthm",
@@ -69,6 +93,7 @@
         },
         {
             "id": 18,
+            "category": "Passcode Theme",
             "name": "Dragon Ball",
             "description": "Dragon ball something.",
             "url": "package/DragonBallPass.passthm",
@@ -77,6 +102,7 @@
         },
         {
             "id": 17,
+            "category": "Passcode Theme",
             "name": "Digital",
             "description": "High-tech keys for high-tech people.",
             "url": "package/Digital.passthm",
@@ -85,6 +111,7 @@
         },
         {
             "id": 16,
+            "category": "Passcode Theme",
             "name": "Dark Red and Black",
             "description": "Dark red and black.",
             "url": "package/dark_red_and_black.passthm",
@@ -93,6 +120,7 @@
         },
         {
             "id": 15,
+            "category": "Passcode Theme",
             "name": "Monopad",
             "description": "Simple monospaced passcode theme.",
             "url": "package/Monopad.passthm",
@@ -101,6 +129,7 @@
         },
         {
             "id": 14,
+            "category": "Passcode Theme",
             "name": "Neon",
             "description": "Feel the color.",
             "url": "package/neon.passthm",
@@ -109,6 +138,7 @@
         },
         {
             "id": 13,
+            "category": "Passcode Theme",
             "name": "Neon 2",
             "description": "Feel the color again.",
             "url": "package/neon2.passthm",
@@ -117,6 +147,7 @@
         },
         {
             "id": 12,
+            "category": "Passcode Theme",
             "name": "Simple Dark",
             "description": "A simple dark passcode theme.",
             "url": "package/simple_dark.passthm",
@@ -125,6 +156,7 @@
         },
         {
             "id": 11,
+            "category": "Passcode Theme",
             "name": "MinePass (Rainbow)",
             "description": "",
             "url": "package/MinePass_Rainbow.passthm",
@@ -133,6 +165,7 @@
         },
         {
             "id": 10,
+            "category": "Passcode Theme",
             "name": "MinePass (Nightly)",
             "description": "",
             "url": "package/MinePass_Nightly.passthm",
@@ -141,6 +174,7 @@
         },
         {
             "id": 9,
+            "category": "Passcode Theme",
             "name": "Simple Dots",
             "description": "",
             "url": "package/Simple_Dots.passthm",
@@ -149,6 +183,7 @@
         },
         {
             "id": 8,
+            "category": "Passcode Theme",
             "name": "Linux Distros",
             "description": "",
             "url": "package/Linux_Distros.passthm",
@@ -157,6 +192,7 @@
         },
         {
             "id": 7,
+            "category": "Passcode Theme",
             "name": "Doraemon",
             "description": "",
             "url": "package/Doraemon.3105pass",
@@ -165,6 +201,7 @@
         },
         {
             "id": 6,
+            "category": "Passcode Theme",
             "name": "Hachiware",
             "description": "",
             "url": "package/Hachiware.passthm",
@@ -173,6 +210,7 @@
         },
         {
             "id": 5,
+            "category": "Passcode Theme",
             "name": "Shin",
             "description": "",
             "url": "package/TelephonyUI-shin.3105pass",
@@ -181,6 +219,7 @@
         },
         {
             "id": 4,
+            "category": "Passcode Theme",
             "name": "Pixel",
             "description": "",
             "url": "package/Fixpixel.3105pass",
@@ -189,6 +228,7 @@
         },
         {
             "id": 3,
+            "category": "Passcode Theme",
             "name": "Snooker",
             "description": "",
             "url": "wallpapers/passtheme/Snooker_Pass.passthm",
@@ -197,6 +237,7 @@
         },
         {
             "id": 2,
+            "category": "Passcode Theme",
             "name": "Star Lord",
             "description": "",
             "url": "wallpapers/passtheme/Star_Lord.passthm",
@@ -205,6 +246,7 @@
         },
         {
             "id": 1,
+            "category": "Passcode Theme",
             "name": "Space Travelers",
             "description": "",
             "url": "wallpapers/passtheme/SpaceTravelers.passthm",
@@ -213,14 +255,7 @@
         },
         {
             "id": 0,
-            "name": "Planets",
-            "description": "",
-            "url": "wallpapers/passtheme/Planets.passthm",
-            "preview": "previews/passtheme/images/Planets_preview.png",
-            "authors": "@The_Nobl3_Guy on Twitter"
-        },
-        }
-        "id": 0,
+            "category": "Passcode Theme",
             "name": "Planets",
             "description": "",
             "url": "wallpapers/passtheme/Planets.passthm",
