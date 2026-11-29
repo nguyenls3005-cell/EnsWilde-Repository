@@ -1,7 +1,7 @@
 {
     "identifier": "com.lsnguyen.enswilde",
     "name": "EnsWilde Repository",
-    "icon": "https://raw.githubusercontent.com/nguyenls3005-cell/EnsWilde/refs/heads/main/MyApp_Dark_1024.png",
+    "icon": "assets/IMG_0238.png",
     "themes": [
         {
             "id": 26,
